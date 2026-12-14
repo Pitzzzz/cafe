@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Popolo Coffee — People and Coffee · Bogor</title>
+<meta name="description" content="Popolo Coffee adalah kedai kopi spesialis bergaya rumah kaca di Bogor, Jawa Barat. People and coffee, sejak Mei 2015.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="animations.css">
+<script>
+  document.documentElement.classList.add('js');
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('reduce');
+</script>
+</head>
+<body>
+
+<!-- A. PRELOADER -->
+<div class="preloader" aria-hidden="true">
+  <div class="pre-logo">Popolo</div>
+  <div class="pre-count"><span class="pre-num">0</span><span>%</span></div>
+</div>
+
+<div class="cursor" aria-hidden="true"></div>
+
+<!-- B. NAVIGASI -->
+<header class="nav" data-nav>
+  <div class="nav-shell">
+    <a class="nav-logo" href="#home" data-cursor>Popolo</a>
+    <nav class="nav-links" aria-label="Navigasi utama">
+      <a href="#home">Beranda</a>
+      <a href="#story">Cerita Kami</a>
+      <a href="#coffee">Menu Kopi</a>
+      <a href="#visit">Lokasi</a>
+      <a href="#contact">Kontak</a>
+    </nav>
+    <a class="btn btn-small" href="https://linktr.ee/popolocoffee" target="_blank" rel="noopener" data-magnetic><span>Pesan &amp; Tautan</span></a>
+    <button class="nav-toggle" aria-label="Buka menu" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
+  </div>
+</header>
+<div class="progress" aria-hidden="true"></div>
+<div class="menu" id="menu" aria-label="Navigasi seluler">
+  <div class="menu-links">
+    <a href="#home">Beranda</a><a href="#story">Cerita Kami</a><a href="#coffee">Menu Kopi</a>
+    <a href="#visit">Lokasi</a><a href="#contact">Kontak</a>
+    <a class="menu-res" href="https://linktr.ee/popolocoffee" target="_blank" rel="noopener">Pesan &amp; Tautan</a>
+  </div>
+  <div class="menu-foot">
+    <span>Jl. Loader No. 9 · Baranangsiang, Bogor</span>
+    <span>Sen–Sab 09.00–20.00 WIB · Minggu Tutup</span>
+  </div>
+</div>
+
+<main>
+<!-- C. HERO (Portal Kotak -> Hero 100%) -->
+<section class="hero" id="home">
+  <div class="hero-portal-bg" aria-hidden="true">
+    <button class="portal-enter" type="button" data-enter-hero aria-label="Masuk ke halaman utama">
+      <span>Gulir atau klik untuk masuk</span><i>↓</i>
+    </button>
+  </div>
+
+  <div class="hero-box" data-hero-box>
+    <div class="hero-box-frame" aria-hidden="true"></div>
+    <div class="hero-media media" data-hero-media><img data-img="hero" alt="Cahaya matahari hangat di dalam rumah kaca Popolo Coffee Bogor"></div>
+    <div class="hero-inner">
+      <h1 class="hero-title">Kopi, cahaya, dan ruang bersama.</h1>
+      <div class="hero-side">
+        <p class="hero-copy">Lahir di rumah kaca bermandikan cahaya di Baranangsiang sejak Mei 2015. Dinding putih bersih, kayu hangat, dedaunan hijau, dan sore Bogor yang tenang.</p>
+        <a class="btn btn-light" href="#coffee" data-magnetic><span>Jelajahi menu kami</span></a>
+      </div>
+    </div>
+    <p class="hero-loc">Bogor, Jawa Barat — 6.6055° S, 106.8140° E</p>
+    <a class="hero-scroll" href="#story" aria-label="Gulir ke cerita kami"><span>Gulir</span><i></i></a>
+  </div>
+</section>
+
+<!-- Marquee -->
+<div class="marquee" aria-hidden="true"><div class="marquee-skew"><div class="marquee-track">
+  <span>People and coffee</span><b></b><span>Bogor sejak 2015</span><b></b><span>Rumah kaca teduh</span><b></b><span>Diseduh perlahan</span><b></b>
+  <span>People and coffee</span><b></b><span>Bogor sejak 2015</span><b></b><span>Rumah kaca teduh</span><b></b><span>Diseduh perlahan</span><b></b>
+</div></div></div>
+
+<!-- D. CERITA BRAND -->
+<section class="story" id="story">
+  <p class="kicker" data-fade>Cerita kami · Bogor, sejak Mei 2015</p>
+  <h2 class="display" data-split>Tentang Orang &amp; Kopi.</h2>
+  <div class="story-grid">
+    <figure class="story-a"><div class="media" data-reveal-img><img data-img="story1" alt="Biji kopi sangrai segar di atas meja kayu"></div><figcaption>Gbr. 1 — Cahaya pagi di meja bar Baranangsiang.</figcaption></figure>
+    <div class="story-text">
+      <p data-fade>Diambil dari kata bahasa Italia yang berarti “orang-orang”, Popolo Coffee hadir pada 13 Mei 2015 di sudut tenang Jalan Loader, Baranangsiang. Kami ingin menciptakan ruang terbuka cahaya tempat teman, tetangga, dan pelancong berbagi meja kayu di tengah rimbun tanaman.</p>
+      <p data-fade>Setiap ruang kami memadukan dinding putih bersih, rangka besi gelap, dan kaca penuh dari lantai ke langit-langit—membiarkan pagi Bogor yang cerah dan hujan sore hari menjadi bagian dari suasana.</p>
+      <p data-fade>Mulai dari es kubus espresso Caffe Cubo yang disiram susu segar hingga seduhan manual biji kopi Nusantara, tiap cangkir diracik untuk menemani obrolan lebih lama.</p>
+      <ul class="facts">
+        <li data-fade><b>2015</b><span>Rumah kaca pertama dibuka di Baranangsiang</span></li>
+        <li data-fade><b>4</b><span>Cabang di kawasan Bogor &amp; Sentul</span></li>
+        <li data-fade><b>Sen–Sab</b><span>Buka 09.00–20.00 WIB (Minggu tutup)</span></li>
+      </ul>
+    </div>
+    <figure class="story-b"><div class="media" data-reveal-img><img data-img="story2" alt="Barista menyeduh kopi single origin Nusantara"></div><figcaption>Gbr. 2 — Espresso segar dan single origin Nusantara.</figcaption></figure>
+  </div>
+</section>
+
+<!-- FILM 3D (Kamera sinematik Three.js) -->
+<section class="film" id="film" aria-label="Film sinematik kopi">
+  <div class="film-stage">
+    <img class="film-fallback" data-img="filmfb" alt="">
+    <canvas class="film-canvas" aria-hidden="true"></canvas>
+    <div class="film-vig"></div>
+    <p class="film-cap" data-from="0.3" data-to="2.6">Setiap pertemuan dimulai dari biji kopi yang baru disangrai.</p>
+    <p class="film-cap" data-from="4.4" data-to="6.0">Ekstraksi perlahan. Cangkir porselen hangat. Tanpa tergesa.</p>
+    <p class="film-cap" data-from="6.2" data-to="8.2">Dari Caffe Cubo yang ikonik hingga seduhan manual yang jernih.</p>
+    <p class="film-cap" data-from="8.6" data-to="10.2">Popolo Coffee — People and Coffee.</p>
+    <div class="film-brand"><span>Popolo Coffee</span><small>Baranangsiang · Bogor</small></div>
+    <p class="film-hint">Gulir untuk menggerakkan kamera</p>
+    <div class="film-wipe" aria-hidden="true"></div>
+  </div>
+</section>
+
+<!-- E. MENU KOPI ANDALAN -->
+<section class="sig" id="coffee">
+  <div class="sig-head">
+    <h2 class="display" data-split>Empat racikan andalan Bogor.</h2>
+    <p data-fade>Kubus espresso dingin, kopi susu gula kelapa, alpukat segar dengan espresso, dan seduhan manual biji kopi Nusantara.</p>
+  </div>
+  <div class="sig-controls" role="region" aria-label="Saring menu kopi">
+    <div class="sig-filters" role="group" aria-label="Kategori minuman">
+      <button class="filter-btn is-active" type="button" data-filter="all" aria-pressed="true">Semua <span>4</span></button>
+      <button class="filter-btn" type="button" data-filter="cold" aria-pressed="false">Dingin &amp; Es Kubus <span>2</span></button>
+      <button class="filter-btn" type="button" data-filter="milk" aria-pressed="false">Susu <span>1</span></button>
+      <button class="filter-btn" type="button" data-filter="filter" aria-pressed="false">Filter <span>1</span></button>
+    </div>
+    <p class="sig-count" aria-live="polite">Menampilkan semua 4 menu andalan Bogor</p>
+  </div>
+  <div class="sig-grid">
+    <article class="drink d1" data-drink data-cat="cold">
+      <div class="media" data-reveal-img>
+        <img data-img="d1" alt="Caffe Cubo es kubus espresso dengan susu dingin">
+        <span class="drink-tag">Andalan · Es</span>
+        <i class="wipe" aria-hidden="true"></i>
+      </div>
+      <div class="drink-info">
+        <div class="drink-top"><h3>Caffe Cubo</h3><span class="price">Rp 46.000</span></div>
+        <p class="drink-desc">Es batu beku dari espresso yang disajikan bersama susu segar dingin dan sirup karamel terpisah—tuang dan nikmati sesuai seleramu.</p>
+        <div class="drink-foot">
+          <p class="drink-meta">Kubus espresso · susu segar · karamel</p>
+          <button class="drink-btn" type="button" aria-expanded="false"><span>Catatan seduh</span><i aria-hidden="true"></i></button>
+        </div>
+        <dl class="drink-notes" hidden>
+          <div><dt>Gaya</dt><dd>Es kubus ala Jepang</dd></div>
+          <div><dt>Sajian</dt><dd>Tuang susu dingin sendiri</dd></div>
+          <div><dt>Profil</dt><dd>Karamel gelap, kakao panggang</dd></div>
+        </dl>
+      </div>
+    </article>
+    <article class="drink d2" data-drink data-cat="milk">
+      <div class="media" data-reveal-img>
+        <img data-img="d2" alt="Ice Coffee Popolo dengan gula kelapa">
+        <span class="drink-tag">Klasik · Susu</span>
+        <i class="wipe" aria-hidden="true"></i>
+      </div>
+      <div class="drink-info">
+        <div class="drink-top"><h3>Ice Coffee Popolo</h3><span class="price">Rp 46.000</span></div>
+        <p class="drink-desc">Favorit harian warga Bogor—double espresso lembut yang berpadu dengan susu dingin dan manis alami gula kelapa Nusantara.</p>
+        <div class="drink-foot">
+          <p class="drink-meta">Double espresso · gula kelapa</p>
+          <button class="drink-btn" type="button" aria-expanded="false"><span>Catatan seduh</span><i aria-hidden="true"></i></button>
+        </div>
+        <dl class="drink-notes" hidden>
+          <div><dt>Pemanis</dt><dd>Gula kelapa alami</dd></div>
+          <div><dt>Susu</dt><dd>Susu segar dingin</dd></div>
+          <div><dt>Profil</dt><dd>Karamel aren, malt lembut</dd></div>
+        </dl>
+      </div>
+    </article>
+    <article class="drink d3" data-drink data-cat="cold">
+      <div class="media" data-reveal-img>
+        <img data-img="d3" alt="Avocado Coffee dengan es krim cokelat">
+        <span class="drink-tag">Andalan · Dingin</span>
+        <i class="wipe" aria-hidden="true"></i>
+      </div>
+      <div class="drink-info">
+        <div class="drink-top"><h3>Avocado Coffee</h3><span class="price">Rp 54.000</span></div>
+        <p class="drink-desc">Alpukat segar yang diblender halus, dipadukan dengan satu shot espresso hangat dan es krim cokelat di atasnya.</p>
+        <div class="drink-foot">
+          <p class="drink-meta">Alpukat segar · espresso · es krim</p>
+          <button class="drink-btn" type="button" aria-expanded="false"><span>Catatan seduh</span><i aria-hidden="true"></i></button>
+        </div>
+        <dl class="drink-notes" hidden>
+          <div><dt>Dasar</dt><dd>Jus alpukat segar</dd></div>
+          <div><dt>Pelengkap</dt><dd>Es krim cokelat &amp; espresso</dd></div>
+          <div><dt>Profil</dt><dd>Kakao pekat, gurih lembut</dd></div>
+        </dl>
+      </div>
+    </article>
+    <article class="drink d4" data-drink data-cat="filter">
+      <div class="media" data-reveal-img>
+        <img data-img="d4" alt="Manual brew kopi filter Nusantara">
+        <span class="drink-tag">Single Origin · Filter</span>
+        <i class="wipe" aria-hidden="true"></i>
+      </div>
+      <div class="drink-info">
+        <div class="drink-top"><h3>Manual Brew</h3><span class="price">Rp 46.000</span></div>
+        <p class="drink-desc">Kopi saring seduh tangan dengan pilihan panen Nusantara—mulai dari Sunda Gulali, Dolok Sanggul, hingga Aceh Queen.</p>
+        <div class="drink-foot">
+          <p class="drink-meta">Sunda · Sumatra · Panas atau Dingin</p>
+          <button class="drink-btn" type="button" aria-expanded="false"><span>Catatan seduh</span><i aria-hidden="true"></i></button>
+        </div>
+        <dl class="drink-notes" hidden>
+          <div><dt>Asal Biji</dt><dd>Sunda Gulali, Dolok Sanggul</dd></div>
+          <div><dt>Metode</dt><dd>V60 pour-over</dd></div>
+          <div><dt>Profil</dt><dd>Sitrus segar, manis seperti teh</dd></div>
+        </dl>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- F. PENGALAMAN RUANG -->
+<section class="exp" aria-label="Suasana ruang">
+  <div class="exp-layer"><div class="media"><img data-img="exp1" alt="Interior putih bermandikan cahaya dan tanaman hijau di Popolo Coffee"></div></div>
+  <div class="exp-layer"><div class="media"><img data-img="exp2" alt="Kursi kayu minimalis di dalam rumah kaca"></div></div>
+  <div class="exp-layer"><div class="media"><img data-img="exp3" alt="Meja bar espresso Popolo dikelilingi tanaman tropis"></div></div>
+  <div class="exp-copy">
+    <h2 class="exp-title display">Cahaya, kayu, dan dedaunan.</h2>
+    <p class="exp-note" data-fade>Dinding kaca penuh, rak tanaman hijau, dan sudut tenang dari Baranangsiang hingga Sentul.</p>
+  </div>
+  <div class="exp-wipe" aria-hidden="true"></div>
+</section>
+
+<!-- G. FILOSOFI -->
+<section class="phil">
+  <p class="kicker">Yang menyatukan kita</p>
+  <p class="phil-text" data-words>Kopi dan kebersamaan. Rumah kaca teduh. Pagi tanpa terburu.</p>
+  <p class="phil-note" data-fade>Baik singgah ke Jalan Loader usai jalan pagi, ngobrol santai di Yasmin, maupun menghirup udara segar di Taman Budaya Sentul, selalu ada kursi hangat di balik kaca.</p>
+</section>
+
+<!-- H. GALERI -->
+<section class="gallery" aria-label="Galeri">
+  <div class="gal-head">
+    <h2 class="display" data-split>Kaca, kayu oak, dan hujan Bogor.</h2>
+    <p data-fade>Dinding putih bersih, rangka besi gelap, dan tanaman tropis yang membingkai tiap cangkir.</p>
+  </div>
+  <figure class="gal g1"><div class="media" data-reveal-img><img data-img="g1" alt="Rumah kaca utama di Baranangsiang"></div><figcaption>Rumah kaca utama, Jl. Loader No. 9</figcaption></figure>
+  <figure class="gal g2"><div class="media" data-reveal-img><img data-img="g2" alt="Biji kopi pilihan Nusantara"></div><figcaption>Biji kopi Nusantara, disangrai segar</figcaption></figure>
+  <figure class="gal g3"><div class="media" data-reveal-img><img data-img="g3" alt="Cangkir keramik putih di meja bar"></div><figcaption>Keramik putih bersih di meja bar</figcaption></figure>
+  <figure class="gal g4"><div class="media" data-reveal-img><img data-img="g4" alt="Seduhan manual kopi filter"></div><figcaption>Single origin seduh tangan</figcaption></figure>
+  <figure class="gal g5"><div class="media" data-reveal-img><img data-img="g5" alt="Cahaya sore menembus dinding kaca"></div><figcaption>Cahaya sore menembus dinding kaca</figcaption></figure>
+  <figure class="gal g6"><div class="media" data-reveal-img><img data-img="g6" alt="Secangkir kopi di dekat tanaman dalam ruang"></div><figcaption>Bersandar di antara tanaman hijau</figcaption></figure>
+</section>
+
+<!-- I. LOKASI -->
+<section class="visit" id="visit">
+  <p class="kicker" data-fade>Kunjungi kami · Bogor</p>
+  <h2 class="display" data-split>Mampir yuk.</h2>
+  <p class="visit-lead" data-fade>Rumah kaca pertama kami berada di Jalan Loader, Baranangsiang, bersama cabang lain di Yasmin, Taman Budaya Sentul, dan Villa Duta.</p>
+  <div class="visit-grid">
+    <div class="visit-info">
+      <div data-fade><h3>Alamat Utama</h3><p>Jl. Loader No. 9, Baranangsiang<br>Bogor Timur, Kota Bogor 16143</p></div>
+      <div data-fade><h3>Cabang Bogor</h3><p>Ruko Yasmin Sektor II · Bogor Barat<br>Taman Budaya Sentul · Villa Duta</p></div>
+      <div data-fade><h3>Jam Buka &amp; Kontak</h3><p>Senin–Sabtu 09.00–20.00 WIB (Minggu Tutup)<br><a href="tel:+622517545475">+62 251 754 5475</a> · <a href="https://www.instagram.com/popolocoffee" target="_blank" rel="noopener">@popolocoffee</a></p></div>
+      <a class="btn btn-dark" href="https://www.openstreetmap.org/?mlat=-6.60550&mlon=106.81400#map=17/-6.60550/106.81400" target="_blank" rel="noopener" data-magnetic><span>Buka di Peta</span></a>
+    </div>
+    <div class="map media" data-reveal-img role="img" aria-label="Peta lokasi Jl. Loader No. 9, Baranangsiang, Bogor"><div class="map-inner"><i class="pin"></i><span>Jl. Loader No. 9 · Baranangsiang, Bogor</span></div></div>
+  </div>
+</section>
+</main>
+
+<!-- J. FOOTER -->
+<footer class="footer" id="contact">
+  <div class="foot-top">
+    <form class="news" data-news novalidate>
+      <p class="foot-kicker">Kabar Berkala</p>
+      <label for="email">Catatan dari rumah kaca Bogor.</label>
+      <p class="news-note">Info panen kopi Nusantara terbaru, kue panggang hangat, dan kabar akhir pekan dari empat ruang Popolo.</p>
+      <div class="news-row">
+        <input id="email" type="email" placeholder="emailkamu@contoh.com" required autocomplete="email">
+        <button class="btn btn-light btn-small" type="submit"><span>Langganan</span></button>
+      </div>
+      <p class="news-msg" role="status" aria-live="polite"></p>
+    </form>
+
+    <nav class="foot-col" aria-label="Jelajahi">
+      <h3 class="foot-title">Jelajahi</h3>
+      <a href="#home">Beranda</a>
+      <a href="#story">Cerita Kami</a>
+      <a href="#coffee">Menu Kopi</a>
+      <a href="#visit">Lokasi</a>
+    </nav>
+
+    <div class="foot-col">
+      <h3 class="foot-title">Ruang di Bogor</h3>
+      <p>Jl. Loader No. 9, Baranangsiang</p>
+      <p>Ruko Yasmin Sektor II</p>
+      <p>Taman Budaya Sentul</p>
+      <p>Villa Duta · Sen–Sab 09.00–20.00</p>
+    </div>
+
+    <nav class="foot-col" aria-label="Terhubung">
+      <h3 class="foot-title">Terhubung</h3>
+      <a href="https://www.instagram.com/popolocoffee" target="_blank" rel="noopener">Instagram · @popolocoffee</a>
+      <a href="https://linktr.ee/popolocoffee" target="_blank" rel="noopener">Pesan &amp; Tautan</a>
+      <a href="https://www.openstreetmap.org/?mlat=-6.60550&mlon=106.81400#map=17/-6.60550/106.81400" target="_blank" rel="noopener">Petunjuk Arah (Peta)</a>
+      <a href="tel:+622517545475">+62 251 754 5475</a>
+    </nav>
+  </div>
+
+  <div class="foot-bottom">
+    <p class="foot-copy">© <span data-year>2026</span> Popolo Coffee — People and Coffee. Bogor, Jawa Barat.</p>
+    <a class="foot-top-link" href="#home">Kembali ke atas ↑</a>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="smooth-scroll.js"></script>
+<script src="scene.js"></script>
+<script src="animations.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

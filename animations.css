@@ -1,0 +1,31 @@
+/* Motion-related styles: hovers, keyframes, cursor, reduced motion */
+@keyframes scrollline{0%{transform:scaleY(0);transform-origin:top}45%{transform:scaleY(1);transform-origin:top}55%{transform:scaleY(1);transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+@keyframes portalbob{0%,100%{transform:translateY(0)}50%{transform:translateY(3px)}}
+@keyframes ping{0%{transform:scale(.55);opacity:.5}100%{transform:scale(1.9);opacity:0}}
+.pin::after{content:'';position:absolute;inset:-10px;border:1px solid var(--cream);border-radius:50%;animation:ping 2.8s ease-out infinite}
+
+/* Button fill hover */
+.btn::before{content:'';position:absolute;inset:0;background:var(--terra);transform:translateY(101%);transition:transform .55s cubic-bezier(.2,.7,.2,1)}
+.btn:hover::before{transform:translateY(0)}
+.btn{transition:color .4s,border-color .4s}
+.btn:hover{color:var(--cream);border-color:var(--terra)}
+
+/* Custom cursor (fine pointers only) */
+.cursor{position:fixed;left:0;top:0;z-index:200;width:14px;height:14px;margin:-7px 0 0 -7px;border-radius:50%;background:var(--cream);mix-blend-mode:difference;pointer-events:none;opacity:0;transition:opacity .3s,width .3s,height .3s,margin .3s}
+.has-cursor .cursor{opacity:1}
+.has-cursor .cursor.big{width:54px;height:54px;margin:-27px 0 0 -27px}
+@media (hover:none),(pointer:coarse){.cursor{display:none}}
+
+/* Film caption/brand start hidden only when GSAP will drive them */
+.has3d .film-cap,.has3d .film-brand{opacity:0}
+
+/* Reduced motion: everything static and visible */
+.reduce *,.reduce *::before,.reduce *::after{animation:none!important;transition-duration:.01ms!important}
+.reduce .hero-scroll i{transform:none}
+.reduce .hero-portal-bg,.reduce .hero-box-frame{display:none}
+.reduce .hero-box{--box:0!important;clip-path:none!important;transform:none!important}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition-duration:.01ms!important}
+  .hero-portal-bg,.hero-box-frame{display:none}
+  .hero-box{--box:0!important;clip-path:none!important;transform:none!important}
+}
